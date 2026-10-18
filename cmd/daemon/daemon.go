@@ -61,7 +61,7 @@ func main() {
 	var tlsCipherSuites []string
 	var tlsCurvePreferences []int32
 	// We are host networked, we set default to loopback by default
-	pflag.StringVar(&probeAddr, "health-probe-bind-address", "127.0.0.1:39400", "The address the probe endpoint binds to.")
+	pflag.StringVar(&probeAddr, "health-probe-bind-address", "127.0.0.1:9302", "The address the probe endpoint binds to.")
 	pflag.StringVar(&metricsAddr, "metrics-bind-address", ":9301", "The address the metric endpoint binds to.")
 	pflag.StringVar(&metricsCertDir, "metrics-cert-dir", "/etc/pki/tls/metrics-certs", "Directory containing TLS certificates for metrics endpoint.")
 	pflag.BoolVar(&secureMetrics, "metrics-secure", true, "If the metrics endpoint should be served securely.")
